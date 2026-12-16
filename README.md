@@ -1,5 +1,9 @@
 # Salt & Pine 盐与松
 
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/m668689/salt-and-pine/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/m668689/salt-and-pine/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+
 [![Play offline](https://img.shields.io/badge/play-offline%20in%20your%20browser-2e6b57)](https://github.com/m668689/salt-and-pine)
 [![License: MIT](https://img.shields.io/badge/license-MIT-f2c14e)](LICENSE)
 [![No assets](https://img.shields.io/badge/art-100%25%20canvas%20paths-4a7fb5)](game/src/art.js)
